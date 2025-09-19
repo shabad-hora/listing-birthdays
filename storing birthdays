@@ -1,0 +1,15 @@
+y=input("enter your name")
+x="my birthday is on"
+y="15.02.2015"
+print (x)
+print(y)
+y=input("enter your name")
+x="my mums birthday is on"
+y="20.02.89"
+print(x)
+print(y)
+y=input("enter your name")
+x="my dads birthday is on"
+y="7.12.82"
+print(x)
+print(y)
